@@ -61,4 +61,4 @@ bun install
 
 # Verify a delegate signature (local testing) using a CLI argument
 bunx tsx scripts/verify-signature.ts "$(cat payload.json)"
-```
+```Final PoC verification
